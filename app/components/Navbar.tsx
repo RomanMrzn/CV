@@ -30,7 +30,7 @@ const Navbar = () => {
     const pathname = usePathname();
     console.log(open);
     return (
-        <nav className=" bg-white  inter border-b border-gray-200 w-full ">
+        <nav className="fixed top-0 w-full border-b border-gray-200 bg-gray-500/10 backdrop-blur-md inter rounded-b-3xl">
             <Container>
                 <button className='pt-2 cursor-pointer md:hidden  text-black   font-bold text-3xl  ' onClick={() => setOpen(true)}>
 
@@ -39,7 +39,7 @@ const Navbar = () => {
 
                 {/* For the desktop */}
 
-                <div className='flex justify-between h-12 items-center w-full  hidden md:flex '>
+                <div className='flex justify-between h-10 items-center w-full  hidden md:flex '>
 
                     {/* Brand */}
                     <div className={`  text-2xl font-medium lobster sm:flex `} style={{ color: PRIMARY_COLOR }} >
