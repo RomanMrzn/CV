@@ -2,7 +2,7 @@
 import Link from 'next/link';
 import React, { useState } from 'react';
 import { FaFacebookF, FaInstagram, FaTwitter } from 'react-icons/fa';
-import Container from './Container';
+import Container from '../utils/Container';
 import { RxCross2, RxHamburgerMenu } from 'react-icons/rx';
 import { PRIMARY_COLOR } from '../utils/constants';
 
