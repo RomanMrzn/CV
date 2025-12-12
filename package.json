@@ -9,8 +9,10 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "@clerk/elements": "^0.23.89",
+    "@clerk/nextjs": "^6.36.2",
     "google-fonts": "^1.0.0",
-    "next": "16.0.8",
+    "next": "^16.0.10",
     "react": "19.2.1",
     "react-dom": "19.2.1",
     "react-icon": "^1.0.0",
